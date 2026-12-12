@@ -1,0 +1,3 @@
+S.Coups individual slideshow now contains the 6 photos supplied by the user.
+Files: images/members/s-coups-1.webp through s-coups-6.webp.
+The homepage group slideshow and member-page links were left unchanged.

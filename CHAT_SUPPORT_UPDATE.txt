@@ -1,0 +1,9 @@
+CARAT FAN MERCH — Seller Chat Update
+
+- Redesigned the seller-support chat using the store's dusty-blue and navy palette.
+- Repositioned the chat window above the floating CART and MORE controls so it does not cover them.
+- Made the chat panel draggable: press/drag the blue header on desktop or touch devices.
+- Added responsive sizing, improved message bubbles, compact quick replies, and a cleaner message composer.
+- The Message Seller shortcut in the More menu still opens the chat. The close button still closes it.
+
+This remains a front-end demo. Chat messages are not sent to a real seller or server.

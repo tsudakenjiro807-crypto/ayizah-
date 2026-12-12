@@ -1,0 +1,14 @@
+Individual member videos installed:
+s-coups.mp4 <- scoups.mp4
+jeonghan.mp4 <- jeonghan.mp4
+joshua.mp4 <- joshua.mp4
+jun.mp4 <- jun.mp4
+hoshi.mp4 <- hoshi.mp4
+wonwoo.mp4 <- wonwoo.mp4
+woozi.mp4 <- woozi.mp4
+the-8.mp4 <- minghao.mp4
+mingyu.mp4 <- mingyu.mp4
+dk.mp4 <- dokyeom.mp4
+seungkwan.mp4 <- seungkwan.mp4
+vernon.mp4 <- vernon.mp4
+dino.mp4 <- dino.mp4

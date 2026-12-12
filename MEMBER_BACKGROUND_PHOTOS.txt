@@ -1,0 +1,9 @@
+INDIVIDUAL MEMBER PAGE BACKGROUNDS
+
+Added the uploaded background photos to these member pages: S.Coups, Jeonghan, Joshua, Jun, Hoshi, Mingyu, The8, DK, Seungkwan, and Dino.
+
+Background photos are stored in images/member-backgrounds/. The member slideshow photos and individual member buttons/pages were left unchanged.
+
+Background photos not yet supplied: Wonwoo, Woozi, and Vernon. Their pages keep the existing group background until their individual background photos are provided.
+
+Added backgrounds: Vernon (vernon.jpg), Wonwoo (wonwoo.jpg), and Woozi (woozi.jpg).

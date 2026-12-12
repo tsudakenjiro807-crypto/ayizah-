@@ -1,0 +1,15 @@
+CARAT FAN MERCH — CHAT PRODUCT SEARCH UPDATE
+
+What changed:
+- Seller chat searches all 255 products across all 13 member pages.
+- Search understands member names and common product terms such as photocard, shirt/hoodie, bag/tote/keychain, and album/plush.
+- Matching results show the real product image, name, member/category, and sample price.
+- Customers can open the product page or add the item to the cart directly from the chat.
+- Existing cart, checkout, order history, receipts, and store styling are retained.
+
+Install the small patch:
+1. Extract this ZIP into the folder that contains your existing SEVENTEEN_STORE folder.
+2. Allow file replacement when prompted.
+3. Reopen index.html and refresh the browser.
+
+All data remains a browser-only demo. The displayed product prices are sample prices, and chat is not connected to a live seller or backend service.

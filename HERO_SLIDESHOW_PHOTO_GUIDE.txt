@@ -1,0 +1,10 @@
+HOMEPAGE HERO SLIDESHOW
+
+The right-side homepage slideshow now includes the two photos you uploaded.
+
+Slide 1: images/seventeen-hero.webp
+Slide 2: images/seventeen-slide-2.webp
+Slide 3: images/seventeen-slide-3.webp
+
+The slideshow changes automatically every 3.5 seconds. Visitors can also use the small dots below the slideshow to select a photo.
+To replace a photo later, keep the same filename and overwrite the image in the images folder.

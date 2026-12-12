@@ -1,0 +1,15 @@
+CARAT FAN MERCH — ORDER RECEIPT
+
+WHAT HAPPENS AFTER CHECKOUT
+1. Add products to your cart and proceed to checkout.
+2. Complete the name, email, contact number, and delivery address fields.
+3. Press PLACE DEMO ORDER.
+4. A receipt opens automatically after the demo order is saved.
+
+RECEIPT OPTIONS
+- DOWNLOAD RECEIPT saves a standalone HTML receipt that can be opened later in a browser.
+- PRINT RECEIPT opens the browser print dialog. Choose a printer or select Save as PDF.
+- Older receipts can be reopened from More > Order History > VIEW / DOWNLOAD RECEIPT.
+
+IMPORTANT
+This website is a browser-only demo. Orders and receipts are stored in the current browser's local storage. No real seller, delivery service, payment gateway, or database is connected. Cash on Delivery is displayed as a sample payment method; no real payment is collected. Clearing browser site data may remove saved demo orders.

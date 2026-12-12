@@ -1,0 +1,4 @@
+Add your homepage background video in this folder with this exact filename:
+seventeen-hero.mp4
+
+Use an MP4 video. The homepage will autoplay it muted, loop it, and show the existing group photo as the poster/fallback if the video is missing or cannot play.

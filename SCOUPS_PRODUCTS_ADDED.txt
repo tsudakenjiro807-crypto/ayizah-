@@ -1,0 +1,4 @@
+S.Coups products are now displayed on s-coups.html under the Shop S.Coups section.
+Categories: Photocards (4), Apparel (3), Accessories (8), Collectibles (4).
+Product prices were not supplied, so the page says “Price to be added” rather than inventing prices.
+Images are stored in images/products/s-coups/<category>/.

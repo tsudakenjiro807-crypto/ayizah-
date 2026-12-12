@@ -1,0 +1,60 @@
+CARAT FAN MERCH — INDIVIDUAL MEMBER MEDIA UPLOAD GUIDE
+
+Each member page has its own three-photo slideshow and its own video.
+Add your own member photos and videos using the exact filenames below.
+Do not use the same photos for every member.
+
+S.Coups (HIP-HOP TEAM)
+  Photos: images/members/s-coups-1.jpg, s-coups-2.jpg, s-coups-3.jpg
+  Video:  videos/members/s-coups.mp4
+
+Jeonghan (VOCAL TEAM)
+  Photos: images/members/jeonghan-1.jpg, jeonghan-2.jpg, jeonghan-3.jpg
+  Video:  videos/members/jeonghan.mp4
+
+Joshua (VOCAL TEAM)
+  Photos: images/members/joshua-1.jpg, joshua-2.jpg, joshua-3.jpg
+  Video:  videos/members/joshua.mp4
+
+Jun (PERFORMANCE TEAM)
+  Photos: images/members/jun-1.jpg, jun-2.jpg, jun-3.jpg
+  Video:  videos/members/jun.mp4
+
+Hoshi (PERFORMANCE TEAM)
+  Photos: images/members/hoshi-1.jpg, hoshi-2.jpg, hoshi-3.jpg
+  Video:  videos/members/hoshi.mp4
+
+Wonwoo (HIP-HOP TEAM)
+  Photos: images/members/wonwoo-1.jpg, wonwoo-2.jpg, wonwoo-3.jpg
+  Video:  videos/members/wonwoo.mp4
+
+Woozi (VOCAL TEAM)
+  Photos: images/members/woozi-1.jpg, woozi-2.jpg, woozi-3.jpg
+  Video:  videos/members/woozi.mp4
+
+The8 (PERFORMANCE TEAM)
+  Photos: images/members/the-8-1.jpg, the-8-2.jpg, the-8-3.jpg
+  Video:  videos/members/the-8.mp4
+
+Mingyu (HIP-HOP TEAM)
+  Photos: images/members/mingyu-1.jpg, mingyu-2.jpg, mingyu-3.jpg
+  Video:  videos/members/mingyu.mp4
+
+DK (VOCAL TEAM)
+  Photos: images/members/dk-1.jpg, dk-2.jpg, dk-3.jpg
+  Video:  videos/members/dk.mp4
+
+Seungkwan (VOCAL TEAM)
+  Photos: images/members/seungkwan-1.jpg, seungkwan-2.jpg, seungkwan-3.jpg
+  Video:  videos/members/seungkwan.mp4
+
+Vernon (HIP-HOP TEAM)
+  Photos: images/members/vernon-1.jpg, vernon-2.jpg, vernon-3.jpg
+  Video:  videos/members/vernon.mp4
+
+Dino (PERFORMANCE TEAM)
+  Photos: images/members/dino-1.jpg, dino-2.jpg, dino-3.jpg
+  Video:  videos/members/dino.mp4
+
+The homepage group video remains: videos/seventeen-group.mp4
+The homepage design and member product sections were kept as they were.

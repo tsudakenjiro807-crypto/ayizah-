@@ -1,0 +1,43 @@
+CARAT FAN MERCH — INDIVIDUAL MEMBER PHOTO & VIDEO UPLOAD GUIDE
+
+Each member page now has its own photo and video section.
+You can add the real media later. Keep the filenames exactly as listed below.
+
+MEMBER       PHOTO (put in images/members/)     VIDEO (put in videos/members/)
+S.Coups      s-coups.jpg                       s-coups.mp4
+Jeonghan     jeonghan.jpg                      jeonghan.mp4
+Joshua       joshua.jpg                        joshua.mp4
+Jun          jun.jpg                           jun.mp4
+Hoshi        hoshi.jpg                         hoshi.mp4
+Wonwoo       wonwoo.jpg                        wonwoo.mp4
+Woozi        woozi.jpg                         woozi.mp4
+The 8        the-8.jpg                         the-8.mp4
+Mingyu       mingyu.jpg                        mingyu.mp4
+DK           dk.jpg                            dk.mp4
+Seungkwan    seungkwan.jpg                     seungkwan.mp4
+Vernon       vernon.jpg                        vernon.mp4
+Dino         dino.jpg                          dino.mp4
+
+Example:
+- S.Coups photo: images/members/s-coups.jpg
+- S.Coups video: videos/members/s-coups.mp4
+
+Use JPG photos and MP4 videos for the easiest compatibility.
+Do not rename the folders css, js, images, or videos.
+Open index.html to start the website, then select a member.
+
+
+HOMEPAGE BACKGROUND VIDEO
+Put the homepage video at: videos/seventeen-hero.mp4
+It will play automatically, silently, and loop behind the homepage hero text.
+The navigation header stays at the top while scrolling.
+
+
+HOMEPAGE GROUP VIDEO
+Place your video at: videos/seventeen-group.mp4
+This is a separate featured video section on the main homepage for all 13 members.
+
+MEMBER PAGE GROUP MEDIA
+- The member pages now use the same five slideshow photos as the homepage.
+- The member pages use the exact same group video file path as the homepage: videos/seventeen-group.mp4.
+- Add your group video once at that path; it will appear on the homepage and all 13 member pages.

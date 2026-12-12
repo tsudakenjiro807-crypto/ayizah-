@@ -1,0 +1,13 @@
+CARAT FAN MERCH - SHOPPING UPDATE
+
+This update keeps the CARAT FAN MERCH visual theme and adjusts the shopping flow:
+
+1. Removed the optional Voucher Code and Message to Seller fields from checkout.
+2. Cart items now display their product thumbnail, name, quantity controls, and line total.
+3. Order History is a separate popup opened from More > Order History. It does not open inside the cart drawer.
+4. Order History shows order number, date, status, purchased product thumbnails, quantities, and total.
+5. Customers can review only products included in one of their saved orders.
+6. A product photo is required for each new review. The photo is resized before browser storage and appears with the saved review on the product page.
+7. The profile name, email, phone number, and address remain prefilled in checkout when saved in My Account.
+
+DEMO LIMITATION: Cart, orders, profiles, and reviews are stored in this browser only. No real payment, seller inbox, delivery, or database connection is included.

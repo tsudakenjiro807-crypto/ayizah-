@@ -1,0 +1,1 @@
+All 13 uploaded member portraits are used in the homepage right-side slideshow and in the member directory cards. The slideshow rotates automatically every four seconds; the dots allow direct selection.

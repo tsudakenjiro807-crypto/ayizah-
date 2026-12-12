@@ -1,0 +1,21 @@
+CARAT FAN MERCH PRODUCT ADDITION
+
+Vernon: 19 images
+  Photocards: 3
+  Apparel: 3
+  Accessories: 9
+  Collectibles: 4
+Dino: 20 images
+  Photocards: 2
+  Apparel: 3
+  Accessories: 7
+  Collectibles: 8
+Seungkwan: 19 images
+  Photocards: 2
+  Apparel: 2
+  Accessories: 9
+  Collectibles: 6
+
+Images are sorted into images/products/<member>/<category>/ folders.
+Product titles are temporary numbered labels and prices remain 'Price to be added'.
+The archive named seanghwa.zip contains Seungkwan-labelled merchandise, so it was added to seungkwan.html.

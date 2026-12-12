@@ -1,0 +1,15 @@
+CARAT FAN MERCH — PAYMENT METHOD CONFIRMATION UPDATE
+
+Checkout now offers:
+- Cash on Delivery (COD): submits the demo order directly.
+- Online Payment (Demo): displays a confirmation prompt with Continue and Cancel.
+
+Continue saves the demo order with payment method "Online Payment (Demo)" and payment status "Online payment selected · not processed".
+Cancel closes the prompt and leaves the customer on Checkout so they can change their choice or continue later.
+
+Safety and scope:
+This is a front-end demonstration only. No payment gateway is connected, no payment credentials are collected, and no real payment is processed.
+
+Files updated:
+- js/svt-shopping.js
+- css/shopping.css

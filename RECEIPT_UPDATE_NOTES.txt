@@ -1,0 +1,10 @@
+CARAT FAN MERCH — RECEIPT UPDATE
+
+Receipt improvements:
+- Every purchased item now shows its saved product photo in the receipt.
+- Product rows show the item name, quantity, unit price, and line total.
+- The Download Receipt and Print Receipt actions remain available.
+- Continue Shopping closes the receipt and scrolls to the product section on Home or member pages.
+- The Continue Shopping button is hidden on printed copies.
+
+This is a browser-only demo. Orders and customer details remain in browser storage.

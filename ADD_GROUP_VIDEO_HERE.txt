@@ -1,0 +1,4 @@
+Place your SEVENTEEN group video in this folder with this exact filename:
+seventeen-group.mp4
+
+The video section is on the homepage under the member directory/feature area. It has playback controls and uses the group hero photo as its poster until the video is uploaded.
