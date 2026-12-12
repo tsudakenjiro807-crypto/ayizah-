@@ -1,0 +1,1 @@
+Put each member's JPG photo in this folder using the exact filenames listed in MEDIA_UPLOAD_GUIDE.txt.
